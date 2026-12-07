@@ -69,7 +69,7 @@ Tracks inclusion, representation, and age evolution across Olympic history.
 ---
 
 ## 🚀 How to View This Project
-1. Download `Olympic_Insights_Dashboard.zip` from this repository.
+1. Download `olymp.pbix` from this repository.
 2. Open the file using **Microsoft Power BI Desktop**.
 3. Use the navigation buttons on the home page to explore all six analytical views and interact with country, year, and sport slicers.
 
